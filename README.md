@@ -1,0 +1,83 @@
+# ui-cookbook
+
+> 个人 UI 速查手册 —— 一个 [Claude Code Skill](https://docs.anthropic.com/claude-code/skills)，收集前端/界面开发与 UI/UX 设计原则的实用 tips，随用随加。
+
+## 这是什么
+
+`ui-cookbook` 是长期维护的个人 UI 速查手册，以 Claude Code Skill 形式组织。它**框架无关为主**，示例默认用原生 CSS/JS/HTML，覆盖两个方向：
+
+- **前端 / 界面开发**：CSS / JS / HTML、动效、交互状态等；
+- **UI / UX 设计原则**：排版、配色、间距、交互规范等。
+
+## 特性
+
+- 框架无关，通用方法论优先；
+- 按主题分文件存放，随用随追加；
+- 三个主要调用场景：**写/改 UI**、**给 AI 提 UI 需求**、**评审/优化已有 UI**。
+
+## 安装
+
+把本仓库放到 Claude Code 的用户级 skills 目录：
+
+```bash
+git clone https://github.com/lishiyu7/ui-cookbook.git ~/.claude/skills/ui-cookbook
+```
+
+或手动复制 / 软链：
+
+```bash
+# 复制
+cp -r . ~/.claude/skills/ui-cookbook
+# 或软链（Windows 用 mklink /D）
+ln -s "$PWD" ~/.claude/skills/ui-cookbook
+```
+
+安装后重启 Claude Code 或开新会话即可。
+
+## 使用
+
+在 Claude Code 中直接说，例如：
+
+- 「用 /ui-cookbook 帮我把这个表单的交互状态补全」
+- 「参考 tips/components.md 给这个下拉选组件选对类型」
+- 「按 tips/verification.md 自查这个页面」
+
+也可以手动打开对应分类文件逐条对照。
+
+## 目录结构
+
+```text
+ui-cookbook/
+├── SKILL.md                   # 用法 + 分类索引 + 追加流程
+├── tips/                      # 按主题分类的 tip 文件
+│   ├── components.md          # 组件用法（7 种「往下展开」组件 + 给 AI 提需求三要素）
+│   ├── layout-spacing.md      # 排版 / 层级 / 间距 / 响应式
+│   ├── color.md               # 配色
+│   ├── interaction-states.md  # 交互状态
+│   ├── accessibility.md       # 可访问性
+│   └── verification.md        # 验证自查
+└── docs/
+    └── requirements/          # 需求与设计文档
+```
+
+## 分类索引
+
+| 分类                  | 文件                         | 内容                                                         |
+| --------------------- | ---------------------------- | ------------------------------------------------------------ |
+| 组件用法              | `tips/components.md`         | 「往下展开」7 种组件区分 + 给 AI 提需求三要素                |
+| 排版/层级/间距/响应式 | `tips/layout-spacing.md`     | 视觉方向、层级、间距节奏、响应式布局                         |
+| 配色                  | `tips/color.md`              | 色彩系统、语义色、对比度、不只靠颜色                         |
+| 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success |
+| 可访问性              | `tips/accessibility.md`      | 语义化 HTML、标签、焦点、ARIA、减少动效                      |
+| 验证自查              | `tips/verification.md`       | 自动化检查顺序 + 浏览器检查 + 降级顺序                       |
+
+## 追加新 tip
+
+三种方式，任选其一：
+
+1. **对话投喂**：告诉 Claude「把这个 tip 加到 `tips/xxx.md`」；
+2. **手动编辑**：直接编辑 `tips/` 下的分类文件；
+
+## 许可
+
+本项目采用 [MIT](https://opensource.org/license/mit) 许可，详见 [LICENSE](LICENSE)。
