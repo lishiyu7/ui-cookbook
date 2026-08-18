@@ -55,6 +55,9 @@ ui-cookbook/
 │   ├── color.md               # 配色
 │   ├── interaction-states.md  # 交互状态
 │   ├── accessibility.md       # 可访问性
+│   ├── typography.md          # 排版 / 字体配对
+│   ├── copy.md                # 文案
+│   ├── anti-slop.md           # 「AI 味」自检
 │   └── verification.md        # 验证自查
 └── docs/
     └── requirements/          # 需求与设计文档
@@ -70,10 +73,13 @@ ui-cookbook/
 | 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success |
 | 可访问性              | `tips/accessibility.md`      | 语义化 HTML、标签、焦点、ARIA、减少动效                      |
 | 验证自查              | `tips/verification.md`       | 自动化检查顺序 + 浏览器检查 + 降级顺序                       |
+| 排版/字体             | `tips/typography.md`         | 2+1 字体配对、禁用默认字体、标题字号、tabular-nums           |
+| 文案                  | `tips/copy.md`               | 不编造数据、按钮动词、错误三段式、空状态三件套               |
+| 「AI 味」自检         | `tips/anti-slop.md`          | 版式 / 文字 / 动效的套版信号清单                             |
 
 ## 追加新 tip
 
-三种方式，任选其一：
+两种方式，任选其一：
 
 1. **对话投喂**：告诉 Claude「把这个 tip 加到 `tips/xxx.md`」；
 2. **手动编辑**：直接编辑 `tips/` 下的分类文件；

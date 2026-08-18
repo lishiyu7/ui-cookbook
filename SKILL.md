@@ -11,7 +11,7 @@ description: 个人 UI 速查手册——前端/界面开发（CSS/JS/HTML）与
 
 - **写/改 UI**：动手前先查对应分类，别凭感觉写。
 - **给 AI 提 UI 需求**：参考 `tips/components.md` 的「给 AI 提需求三要素」，把需求说清楚。
-- **评审/优化已有 UI**：按分类逐条对照，挑出可改进点。
+- **评审/优化已有 UI**：按分类逐条对照，挑出可改进点；先用 `tips/anti-slop.md` 扫一遍「AI 味」套版信号。
 
 ## 分类索引
 
@@ -23,6 +23,9 @@ description: 个人 UI 速查手册——前端/界面开发（CSS/JS/HTML）与
 | 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success |
 | 可访问性              | `tips/accessibility.md`      | 语义化 HTML、标签、焦点、ARIA、减少动效                      |
 | 验证自查              | `tips/verification.md`       | 自动化检查顺序 + 浏览器检查 + 降级顺序                       |
+| 排版/字体             | `tips/typography.md`         | 2+1 字体配对、禁用默认字体、标题字号、tabular-nums           |
+| 文案                  | `tips/copy.md`               | 不编造数据、按钮动词、错误三段式、空状态三件套               |
+| 「AI 味」自检         | `tips/anti-slop.md`          | 版式 / 文字 / 动效的套版信号清单                             |
 
 ## 追加新 tip
 

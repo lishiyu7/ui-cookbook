@@ -39,3 +39,38 @@
 ## 边界测试
 
 用「最长的内容」和「最空的内容」各跑一遍：超长标签、超长文本、空数据、单字、错误提示，这些才是排版最容易翻车的地方。
+
+## 不对称=刻意，对称=生成
+
+觉得布局平，就做一个：打破一个网格 / 列宽错落 / 主 CTA 移出中线 / 删一张卡换留白 / 改一个区块的 padding 让节奏不齐。
+
+## 全局横向防溢出
+
+```css
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+```
+
+用 `clip` 不用 `hidden`：`hidden` 会新建滚动容器、破坏 sticky/fixed。配合溢出元素（超宽图、斜置 mockup）也不产生横向滚动条。
+
+## 可点击文案永不换行
+
+按钮 / 导航 / CTA 标签在窄屏换两行 = 样式错误。修法按顺序：
+
+1. 缩短文案：「Get started free」→「Start free」；
+2. `white-space: nowrap`，让父容器重排；
+3. 窄屏折叠导航（菜单 / 抽屉）。
+
+## 网格与图片
+
+- 图片所在网格轨道用 `minmax(0, 1fr)`，别裸 `1fr`——`1fr` 的最小值按图片原始宽度算，手机会被撑爆。
+- 标题大字加 `overflow-wrap: anywhere; min-width: 0`，长单词也能断行。
+
+## 单位
+
+- 不用 `width: 100vw`（桌面带滚动条会横向溢出），用 `width: 100%` + padding。
+- 全高布局用 `dvh` / `svh` 不用 `vh`（移动端地址栏高度会变）。
+
+## z-index 命名分层
+
+别 `9999`。用语义分层：`--z-base 1 / --z-raised 10 / --z-dropdown 100 / --z-sticky 200 / --z-modal 400 / --z-toast 500 / --z-tooltip 600`。
