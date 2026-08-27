@@ -18,6 +18,7 @@ description: 个人 UI 速查手册——前端/界面开发（CSS/JS/HTML）与
 | 分类                  | 文件                         | 内容                                                         |
 | --------------------- | ---------------------------- | ------------------------------------------------------------ |
 | 组件用法              | `tips/components.md`         | 「往下展开」7 种组件区分 + 给 AI 提需求三要素                |
+| 术语速查              | `tips/glossary.md`           | 137 个前端术语（表单/内容/弹窗/导航/区块/布局等）双语词汇表   |
 | 排版/层级/间距/响应式 | `tips/layout-spacing.md`     | 视觉方向、层级、间距节奏、响应式布局                         |
 | 配色                  | `tips/color.md`              | 色彩系统、语义色、对比度、不只靠颜色                         |
 | 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success |

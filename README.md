@@ -51,6 +51,7 @@ ui-cookbook/
 ├── SKILL.md                   # 用法 + 分类索引 + 追加流程
 ├── tips/                      # 按主题分类的 tip 文件
 │   ├── components.md          # 组件用法（7 种「往下展开」组件 + 给 AI 提需求三要素）
+│   ├── glossary.md            # 术语速查（137 个前端术语双语词汇表）
 │   ├── layout-spacing.md      # 排版 / 层级 / 间距 / 响应式
 │   ├── color.md               # 配色
 │   ├── interaction-states.md  # 交互状态
@@ -68,6 +69,7 @@ ui-cookbook/
 | 分类                  | 文件                         | 内容                                                         |
 | --------------------- | ---------------------------- | ------------------------------------------------------------ |
 | 组件用法              | `tips/components.md`         | 「往下展开」7 种组件区分 + 给 AI 提需求三要素                |
+| 术语速查              | `tips/glossary.md`           | 137 个前端术语（表单/内容/弹窗/导航/区块/布局等）双语词汇表   |
 | 排版/层级/间距/响应式 | `tips/layout-spacing.md`     | 视觉方向、层级、间距节奏、响应式布局                         |
 | 配色                  | `tips/color.md`              | 色彩系统、语义色、对比度、不只靠颜色                         |
 | 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success |
