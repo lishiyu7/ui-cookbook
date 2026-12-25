@@ -20,7 +20,7 @@
 | 9. CSS 布局 | 11 | `layout-spacing.md` |
 | 10. 排版 | 3 | `typography.md` |
 | 11. 视觉样式 | 11 | `color.md` |
-| 12. 动效 | 5 | `interaction-states.md` |
+| 12. 动效 | 5 | `motion.md` |
 | 13. 指针交互 | 7 | `interaction-states.md` |
 
 ---
