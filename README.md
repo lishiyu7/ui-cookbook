@@ -39,7 +39,7 @@ ln -s "$PWD" ~/.claude/skills/ui-cookbook
 在 Claude Code 中直接说，例如：
 
 - 「用 /ui-cookbook 帮我把这个表单的交互状态补全」
-- 「参考 tips/components.md 给这个下拉选组件选对类型」
+- 「参考 tips/components.md 给这个下拉选组件选对类型，并指定参考图看哪部分」
 - 「按 tips/verification.md 自查这个页面」
 
 也可以手动打开对应分类文件逐条对照。
@@ -50,11 +50,11 @@ ln -s "$PWD" ~/.claude/skills/ui-cookbook
 ui-cookbook/
 ├── SKILL.md                   # 用法 + 分类索引 + 追加流程
 ├── tips/                      # 按主题分类的 tip 文件
-│   ├── principles.md          # 产品原则
-│   ├── components.md          # 组件用法（7 种「往下展开」组件 + 给 AI 提需求三要素）
+│   ├── principles.md          # 产品原则（布局自己说话、设计呼应产品、AI 协作与复盘）
+│   ├── components.md          # 组件用法（7 种「往下展开」组件 + 给 AI 提需求四要素 + 可视化选择）
 │   ├── glossary.md            # 术语速查（137 个前端术语双语词汇表）
-│   ├── layout-spacing.md      # 排版 / 层级 / 间距 / 响应式
-│   ├── color.md               # 配色
+│   ├── layout-spacing.md      # 排版 / 层级 / 间距 / 响应式（布局表达关系、卡片与间距节奏）
+│   ├── color.md               # 配色（纯色优先、阴影克制）
 │   ├── interaction-states.md  # 交互状态
 │   ├── motion.md              # 动效（空间连续性）
 │   ├── accessibility.md       # 可访问性
@@ -70,18 +70,18 @@ ui-cookbook/
 
 | 分类                  | 文件                         | 内容                                                         |
 | --------------------- | ---------------------------- | ------------------------------------------------------------ |
-| 产品原则              | `tips/principles.md`         | 功能可用只是基本、真实交互 Demo、统一设计语言、人主导判断    |
-| 组件用法              | `tips/components.md`         | 「往下展开」7 种组件区分 + 给 AI 提需求三要素                |
+| 产品原则              | `tips/principles.md`         | 布局自己说话、设计呼应产品、功能可用只是基本、AI 协作与复盘   |
+| 组件用法              | `tips/components.md`         | 「往下展开」7 种组件区分 + 给 AI 提需求四要素 + 可视化选择    |
 | 术语速查              | `tips/glossary.md`           | 137 个前端术语（表单/内容/弹窗/导航/区块/布局等）双语词汇表   |
-| 排版/层级/间距/响应式 | `tips/layout-spacing.md`     | 视觉方向、层级、间距节奏、响应式布局                         |
-| 配色                  | `tips/color.md`              | 色彩系统、语义色、对比度、不只靠颜色                         |
+| 排版/层级/间距/响应式 | `tips/layout-spacing.md`     | 布局表达关系、每屏一个重点、卡片与间距节奏、响应式布局       |
+| 配色                  | `tips/color.md`              | 色彩系统、语义色、对比度、纯色优先、阴影克制                   |
 | 交互状态              | `tips/interaction-states.md` | hover / focus / loading / empty / error / disabled / success、交互原则 |
 | 动效                  | `tips/motion.md`             | 进出场空间连续性、origin、克制                               |
 | 可访问性              | `tips/accessibility.md`      | 语义化 HTML、标签、焦点、ARIA、减少动效                      |
 | 验证自查              | `tips/verification.md`       | 自动化检查顺序 + 浏览器检查 + 降级顺序                       |
 | 排版/字体             | `tips/typography.md`         | 2+1 字体配对、禁用默认字体、标题字号、tabular-nums           |
-| 文案                  | `tips/copy.md`               | 说人话、不编造数据、按钮动词、错误三段式、空状态三件套       |
-| 「AI 味」自检         | `tips/anti-slop.md`          | 版式 / 文字 / 动效的套版信号清单                             |
+| 文案                  | `tips/copy.md`               | 说人话、写出用户处境、删多余说明、不编造数字、错误三段式     |
+| 「AI 味」自检         | `tips/anti-slop.md`          | 两条核心 + 版式 / 文字 / 动效的套版信号清单                   |
 
 ## 追加新 tip
 
